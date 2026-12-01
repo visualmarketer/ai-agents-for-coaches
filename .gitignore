@@ -1,0 +1,10 @@
+# Never upload secrets
+.env
+.env.*
+*.key
+*credentials*.json
+
+# System files
+.DS_Store
+Thumbs.db
+node_modules/
